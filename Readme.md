@@ -17,3 +17,9 @@ Solo en mi laboratorio: mis máquinas virtuales Kali y Ubuntu. Nunca contra sist
 ## Uso
 
 python netpulse.py --network 192.168.56.0/24
+
+
+## Día 2: Escaneo de puertos
+- `scan_ports.py` revisa los puertos 21, 22, 23, 53, 80, 443, 3306 y 8080
+- Usa sockets TCP, sin Nmap, solo con la librería estándar de Python.
+- Compara el resultado con Nmap para validar qué puertos están abiertos.
